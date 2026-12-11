@@ -123,3 +123,9 @@ python app.py \
 python app.py --no-invert-depth
 ```
 - For better real-time speed, use a smaller YOLO11 model and lower process FPS.
+
+
+## Contributors
+
+- [@LikhithDeveloper](https://github.com/LikhithDeveloper)
+- [@sivarammarpu](https://github.com/sivarammarpu)
